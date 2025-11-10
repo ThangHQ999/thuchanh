@@ -1,0 +1,32 @@
+{
+  "courses": [
+    {
+      "title": "1243567u8",
+      "price": "5000",
+      "description": "13243rt546y",
+      "id": 1
+    },
+    {
+      "title": "1234rgt",
+      "price": "5000",
+      "description": "2e3r4t5y",
+      "id": 2
+    }
+  ],
+  "lessons": [
+    {
+      "title": "ưerthyju",
+      "content": "ádghj",
+      "id": 1
+    }
+  ],
+  "users": [
+    {
+      "email": "a1@gmail.com",
+      "password": "$2a$10$X7rMD597VHFnWpf3dfiB5ezpAUVVnMZafzVEURJycSENcFgJKbcI2",
+      "fullname": "Hoàng Quang Thắng",
+      "role": "admin",
+      "id": 1
+    }
+  ]
+}
